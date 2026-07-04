@@ -1,0 +1,9 @@
+{
+  "item.beggars.begging_bowl": "Begging Bowl",
+  "message.beggars.tool_disabled": "You cannot use tools!",
+  "message.beggars.cooldown": "%s has already given you, please wait %s before asking again.",
+  "message.beggars.success": "You received alms!",
+  "message.beggars.random_bonus": "You received an unexpected gift!",
+  "message.beggars.boss_fail": "The boss is enraged and attacks you!",
+  "effect.beggars.generous": "Generous"
+}

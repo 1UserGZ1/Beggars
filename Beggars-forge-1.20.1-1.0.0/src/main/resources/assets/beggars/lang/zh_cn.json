@@ -1,0 +1,9 @@
+{
+  "item.beggars.begging_bowl": "乞讨碗",
+  "message.beggars.tool_disabled": "你不能使用工具！",
+  "message.beggars.cooldown": "%s 已经给过你了，还需要等待 %s 才能再次乞讨。",
+  "message.beggars.success": "你获得了施舍！",
+  "message.beggars.random_bonus": "你获得了意外的恩赐！",
+  "message.beggars.boss_fail": "首领被激怒并攻击你！",
+  "effect.beggars.generous": "慷慨解囊"
+}
